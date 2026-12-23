@@ -72,6 +72,9 @@ list(APPEND plugin_libs whi_nav2_io_request_action_bt_node)
 add_library(whi_nav2_compute_route_action_bt_node SHARED src/action/compute_route_action.cpp)
 list(APPEND plugin_libs whi_nav2_compute_route_action_bt_node)
 
+add_library(whi_nav2_set_array_action_bt_node SHARED src/action/set_array_action.cpp)
+list(APPEND plugin_libs whi_nav2_set_array_action_bt_node)
+
 # condition
 add_library(whi_nav2_is_robot_idle_condition_bt_node SHARED src/condition/is_robot_idle_condition.cpp)
 list(APPEND plugin_libs whi_nav2_is_robot_idle_condition_bt_node)

@@ -69,6 +69,11 @@
       <output_port name="error_msg">"Compute route to pose error message"</output_port>
     </Action>
 
+    <Action ID="SetArray">
+      <input_port name="set_array_service">Service name of set array request</input_port>
+      <input_port name="data">Value to set to IO port</input_port>
+    </Action>
+
     <!-- ############################### CONDITION NODES ############################## -->
     <Condition ID="IsRobotIdle">
         <input_port name="state_topic">State topic</input_port>
